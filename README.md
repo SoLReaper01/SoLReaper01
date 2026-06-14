@@ -1,4 +1,19 @@
-## Hi there 👋
+## Hi, I' Juan Aguilar
+
+Computer Science Student at CSUN
+
+## Interests
+- Software Engineering
+- Backend Development
+- Databases
+- AI
+
+## Languages
+
+- Java
+- Python
+- Javascript
+- SQL
 
 <!--
 **SoLReaper01/SoLReaper01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
