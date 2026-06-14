@@ -8,6 +8,9 @@ Computer Science Student at CSUN
 - Databases
 - AI
 
+## Projects
+
+
 ## Languages
 
 - Java
